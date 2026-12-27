@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-import { ArrowRight, BookOpen, Dices, Import, MessagesSquare, Shuffle, Smile, TrendingUp, Zap } from 'lucide-react'
+import { ArrowRight, BookOpen, Dices, Import, MessagesSquare, Settings, Shuffle, Smile, TrendingUp, Zap } from 'lucide-react'
 import type { Post } from '../lib/types'
 import { useStore } from '../store'
 import { hueStyle, PillarIcon } from '../ui/bits'
@@ -17,8 +17,11 @@ export function Home() {
   const published = useMemo(() => s.posts.filter((p) => p.published).sort((a, b) => b.publishedAt!.localeCompare(a.publishedAt!)).slice(0, 10), [s.posts])
   const flagged = s.posts.filter((p) => p.duplicateOf).length
 
+  const gear = <a className="icon-btn" href="#/settings" aria-label="Settings"><Settings /></a>
+
   if (!s.posts.length) return (
     <section className="welcome">
+      {gear}
       <img src={character} alt="ExpatBuildr character with a backpack and laptop" width={128} height={220} />
       <h1>Never wonder what to post again.</h1>
       <p>Import the JSON files from your research trackers. Every post lands here, sorted and ready to copy.</p>
@@ -29,7 +32,7 @@ export function Home() {
 
   return (
     <>
-      <header className="screen-head"><h1>BuildrPost <small>by ExpatBuildr</small></h1><p>{plural(available.length, 'post')} ready to publish</p></header>
+      <header className="screen-head split"><div><h1>BuildrPost <small>by ExpatBuildr</small></h1><p>{plural(available.length, 'post')} ready to publish</p></div>{gear}</header>
       <a className="hero with-guy" href="#/discover/idk">
         <img src={character} alt="" width={265} height={456} />
         <strong>I don't know what to post</strong>

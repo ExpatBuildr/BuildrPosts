@@ -38,7 +38,10 @@ if (/\(current\).*deviceLocked=1/.test(sh('dumpsys trust | grep deviceLocked')))
 let { browser, page } = await open()
 assert(front().includes(APP), `BuildrPost is not in front: ${front()}`)
 const h1 = (name) => page.getByRole('heading', { level: 1, name }).waitFor()
-const tab = (name) => page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click()
+const tab = async (name) => {
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: name === 'Settings' ? 'Home' : name }).click()
+  if (name === 'Settings') await page.getByRole('link', { name: 'Settings' }).click()
+}
 const b = (name, exact = false) => page.getByRole('button', { name, exact })
 const ok = (what) => console.log('ok  ', what)
 

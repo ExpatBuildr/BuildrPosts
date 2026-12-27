@@ -4,8 +4,8 @@ import { commitImport, library, relabel } from './store'
 
 // Every JSON file in the private jsons/ folder is built into the app. Git ignores that folder.
 const FILES = import.meta.glob<unknown>('../jsons/*.json', { import: 'default' })
-/** Change this when built-in posts get new tags or tracker names, so phones that already have them catch up once. */
-const LABELS = 'labels:2026-12-27'
+/** Change this when built-in posts get new tags, tracker names or sources, so phones that already have them catch up once. */
+const LABELS = 'labels:2026-12-27-learn'
 export const hasBundled = Object.keys(FILES).length > 0
 
 export const readBundled = (): Promise<ImportFile[]> => Promise.all(Object.entries(FILES).map(async ([path, load]) =>
@@ -18,7 +18,7 @@ export const readBundled = (): Promise<ImportFile[]> => Promise.all(Object.entri
 export async function addBundled(files: ImportFile[], again = false): Promise<number> {
   const a = await analyzeImport(files, library())
   if (!library().settings.delivered.includes(LABELS)) {
-    const labels = new Map<string, Pick<Post, 'tracker' | 'tags'>>()
+    const labels = new Map<string, Pick<Post, 'tracker' | 'tags' | 'source'>>()
     for (const { post } of a.candidates) if (!labels.has(post.hash)) labels.set(post.hash, post)
     await relabel(labels, LABELS)
   }

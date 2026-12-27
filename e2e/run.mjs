@@ -37,7 +37,10 @@ async function phone(url = main.url, options = {}) {
   page.on('console', (m) => { if (m.type() === 'error' && !/ERR_CONNECTION_REFUSED|ERR_INTERNET/.test(m.text())) errors.push(m.text()) })
   await page.goto(url)
   const b = (name, exact = false) => page.getByRole('button', { name, exact })
-  const tab = (name) => page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click()
+  const tab = async (name) => {
+    await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: name === 'Settings' ? 'Home' : name }).click()
+    if (name === 'Settings') await page.getByRole('link', { name: 'Settings' }).click()
+  }
   const h1 = (name) => page.getByRole('heading', { level: 1, name }).waitFor()
   const samples = async () => { await b('Try it with sample posts').click(); await page.getByText('36 posts ready').waitFor() }
   const shot = (name, full = false) => shots && page.waitForTimeout(350).then(() => page.screenshot({ path: join(shots, name + '.png'), fullPage: full }))
@@ -119,6 +122,20 @@ const scenarios = {
     await page.locator('input[type=file]').setInputFiles('samples/sample-tracker-2.json'); await b('Nothing selected').waitFor()
     await b('Choose other files').click(); await b('Paste JSON instead').click()
     await page.getByRole('textbox', { name: 'Tracker export' }).fill('[{"text":"Pasted in"}]'); await b('Review posts').click(); await b('Import 1 post').click(); await t.count('40 posts')
+    return t
+  },
+  async 'learn store'() {
+    const t = await phone(); const { page, b } = t, url = 'https://expatbuildr.com/learn/start/playbooks/first-customer'
+    await page.getByRole('link', { name: 'Settings' }).click(); await t.h1('Settings'); await page.getByRole('link', { name: 'Import posts' }).click()
+    await b('Paste JSON instead').click()
+    await page.getByRole('textbox', { name: 'Tracker export' }).fill(JSON.stringify([{ text: 'Teaches one small thing', source: url }, { text: `Go and see it: ${url}`, source: url }, { text: 'About something else' }]))
+    await b('Review posts').click(); await b('Import 3 posts').click(); await t.count('3 posts')
+    await t.tab('Learn'); await t.h1('Learn'); await t.shot('15-learn', true); await t.fits('learn')
+    await page.getByRole('link', { name: /^First Customer Playbook\s*2$/ }).click(); await t.h1('First Customer Playbook')
+    await page.locator('.card').nth(1).waitFor(); assert.equal(await page.locator('.card').count(), 2); await t.shot('16-learn-product', true); await t.fits('learn product')
+    await b('With link').click(); assert.match(await page.locator('.card .post-text').innerText(), /Go and see/)
+    await b('No link').click(); assert.match(await page.locator('.card .post-text').innerText(), /Teaches/)
+    await b('Copy link').click(); await page.getByText('Link copied').waitFor(); assert.equal(await page.evaluate(() => navigator.clipboard.readText()), url)
     return t
   },
   async 'every discovery mode'() {

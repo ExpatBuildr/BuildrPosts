@@ -22,11 +22,11 @@ describe('built-in posts', () => {
     expect(await addBundled(file([one, two]), true)).toBe(1)
   })
   it('updates labels on posts already in the library once, and keeps the rest', async () => {
-    const files = [{ name: 'lib.json', content: JSON.stringify([{ text: one, pillar: 'Remote Work', category: 'C', style: 'Educational', tags: ['viral', 'jobs'], tracker: 'New name' }]) }]
+    const files = [{ name: 'lib.json', content: JSON.stringify([{ text: one, pillar: 'Remote Work', category: 'C', style: 'Educational', tags: ['viral', 'jobs'], tracker: 'New name', source: 'https://example.com/a' }]) }]
     await store.commitImport([post({ id: 'old', text: one, tracker: 'Old name', tags: ['jobs', 'mine'], favorite: true }), post({ id: 'other', text: two, tracker: 'Mine' })], log)
     await addBundled(files)
     const saved = async (id: string) => (await loadLibrary()).posts.find((p) => p.id === id)
-    expect(await saved('old')).toMatchObject({ tracker: 'New name', tags: ['viral', 'jobs', 'mine'], favorite: true })
+    expect(await saved('old')).toMatchObject({ tracker: 'New name', tags: ['viral', 'jobs', 'mine'], source: 'https://example.com/a', favorite: true })
     expect(await saved('other')).toMatchObject({ tracker: 'Mine' })
     const { text, pillar, category, style, source, origin, verify, publishedAt } = (await saved('old'))!
     await store.savePost({ text, pillar, category, style, source, origin, verify, publishedAt, tags: ['jobs'] }, 'old')

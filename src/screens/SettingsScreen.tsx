@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ChevronRight, Download, FileUp, RotateCcw, Trash2 } from 'lucide-react'
+import { ArrowLeft, ChevronRight, Download, FileUp, RotateCcw, Trash2 } from 'lucide-react'
 import { backupJson, parseBackup, postsJson } from '../lib/backup'
 import { getSnapshot, listSnapshots } from '../lib/db'
 import { emptyLibrary } from '../lib/defaults'
@@ -58,7 +58,7 @@ export function SettingsScreen() {
 
   return (
     <>
-      <header className="screen-head"><h1>Settings</h1></header>
+      <header className="screen-head"><a className="back" href="#/home"><ArrowLeft aria-hidden />Home</a><h1>Settings</h1></header>
       <section><h2>Library</h2><ul className="list">
         <li><a className="list-main" href="#/import">Import posts<ChevronRight aria-hidden /></a></li>
         <li><a className="list-main" href="#/duplicates">Possible duplicates<span>{flagged}</span></a></li>

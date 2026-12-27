@@ -32,6 +32,12 @@ To update, install a newer APK over the old one. Your posts stay. Don't uninstal
 
 Importing never changes or replaces a post you already have. The format is in [docs/TRACKER_PROMPT.md](docs/TRACKER_PROMPT.md), with examples in [samples](samples).
 
+## Promote the Learn store
+
+The **Learn** tab lists every product in the ExpatBuildr Learn store and the posts that promote it. A post belongs to a product when its `source` is that product's page. Products are listed in `src/lib/learn.ts`.
+
+Settings is the gear at the top of Home.
+
 ## Post to a network
 
 Tap **Post** on any card and choose Threads, X, LinkedIn, Facebook or Bluesky. The network's own app opens with the text filled in, and you publish from there. BuildrPost never signs in to your accounts. The text is also copied, in case you need to paste it.

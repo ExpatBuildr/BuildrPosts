@@ -69,7 +69,7 @@ export function activeCount(f: Filters): number {
     [f.favorite, f.published, f.verify, f.origin].filter((v) => v !== 'any').length + (f.from ? 1 : 0) + (f.to ? 1 : 0)
 }
 
-export function countBy(posts: readonly Post[], key: 'pillar' | 'category' | 'style' | 'tracker'): Map<string, number> {
+export function countBy(posts: readonly Post[], key: 'pillar' | 'category' | 'style' | 'tracker' | 'source'): Map<string, number> {
   const m = new Map<string, number>()
   for (const p of posts) m.set(p[key], (m.get(p[key]) ?? 0) + 1)
   return m

@@ -125,14 +125,15 @@ export async function deletePost(id: string) {
   const cleared = new Map(flagged.map((p) => [p.id, p]))
   await commit({ deletePosts: [id], putPosts: flagged }, { posts: state.posts.filter((p) => p.id !== id).map((p) => cleared.get(p.id) ?? p) })
 }
-/** Gives posts already in the library a new tracker name and any missing tags. Keyed by content hash. */
-export async function relabel(labels: Map<string, Pick<Post, 'tracker' | 'tags'>>, doneKey: string) {
+/** Gives posts already in the library a new tracker name, any missing tags and a source if they have none. Keyed by content hash. */
+export async function relabel(labels: Map<string, Pick<Post, 'tracker' | 'tags' | 'source'>>, doneKey: string) {
   const changed = new Map<string, Post>()
   for (const p of state.posts) {
     const l = labels.get(p.hash)
     if (!l) continue
     const tags = [...l.tags.filter((t) => !p.tags.includes(t)), ...p.tags]
-    if (tags.length > p.tags.length || l.tracker !== p.tracker) changed.set(p.id, { ...p, tags, tracker: l.tracker })
+    const source = p.source || l.source
+    if (tags.length > p.tags.length || l.tracker !== p.tracker || source !== p.source) changed.set(p.id, { ...p, tags, source, tracker: l.tracker })
   }
   if (changed.size) await commit({ putPosts: [...changed.values()] }, { posts: state.posts.map((p) => changed.get(p.id) ?? p) })
   await saveSettings({ delivered: [...state.settings.delivered, doneKey] })

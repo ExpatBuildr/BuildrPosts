@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useSyncExternalStore } from 'react'
-import { CircleCheck, Compass, Heart, House, Layers, Settings } from 'lucide-react'
+import { CircleCheck, Compass, GraduationCap, Heart, House, Layers } from 'lucide-react'
 import { addBundled, hasBundled, readBundled } from './bundled'
 import { getState, load, useStore } from './store'
 import { Overlays } from './ui/overlay'
@@ -8,6 +8,7 @@ import { hideSplash, isNative, plural, setBars } from './ui/device'
 import { Home } from './screens/Home'
 import { Browse } from './screens/Browse'
 import { Discover, isMode } from './screens/Discover'
+import { Learn } from './screens/Learn'
 import { Pillars } from './screens/Pillars'
 import { Favorites, Published } from './screens/Saved'
 import { Duplicates } from './screens/Duplicates'
@@ -15,8 +16,8 @@ import { ImportScreen } from './screens/ImportScreen'
 import { SettingsScreen } from './screens/SettingsScreen'
 
 const TABS = [
-  ['home', 'Home', House], ['browse', 'Browse', Compass], ['pillars', 'Pillars', Layers],
-  ['favorites', 'Favorites', Heart], ['published', 'Published', CircleCheck], ['settings', 'Settings', Settings],
+  ['home', 'Home', House], ['browse', 'Browse', Compass], ['learn', 'Learn', GraduationCap], ['pillars', 'Pillars', Layers],
+  ['favorites', 'Favorites', Heart], ['published', 'Published', CircleCheck],
 ] as const
 async function start() {
   await load()
@@ -28,7 +29,7 @@ async function start() {
   })
 }
 
-const PARENT: Record<string, string> = { discover: 'home', import: 'settings', duplicates: 'settings' }
+const PARENT: Record<string, string> = { discover: 'home', settings: 'home', import: 'home', duplicates: 'home' }
 
 const useRoute = () => useSyncExternalStore((fn) => { window.addEventListener('hashchange', fn); return () => window.removeEventListener('hashchange', fn) }, () => location.hash.replace(/^#\/?/, '') || 'home')
 
@@ -36,6 +37,7 @@ function Screen({ route }: { route: string }) {
   const [name, arg = ''] = route.split('/')
   switch (name) {
     case 'browse': return <Browse />
+    case 'learn': return <Learn slug={arg} />
     case 'pillars': return <Pillars />
     case 'favorites': return <Favorites />
     case 'published': return <Published />
