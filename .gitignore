@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+.vite/
+# Your real content stays private: never commit exports or backups
+/exports/
+buildrpost-backup-*.json
+buildrpost-posts-*.json
+*.apk
+# Your tracker exports. This repository is public.
+/jsons/

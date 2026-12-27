@@ -1,0 +1,54 @@
+{
+  "tracker": "Second Tracker",
+  "original_posts": [
+    {
+      "text": "The best remote teams don't have fewer meetings — they have better documents!",
+      "pillar": "Remote Work",
+      "category": "Async Work",
+      "style": "Observation",
+      "tags": "async, teams",
+      "source": "@example"
+    },
+    {
+      "text": "Your first online income should be boring.\n\nSell a skill. Get paid first. Then experiment.",
+      "pillar": "making money online",
+      "category": "first income",
+      "style": "Hot Take",
+      "tags": [
+        "income"
+      ]
+    }
+  ],
+  "generated_posts": [
+    {
+      "id": "sample-001",
+      "text": "Same ID as a sample, completely different words, so both must survive.",
+      "pillar": "Remote Work",
+      "category": "Tools",
+      "style": "Educational",
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "text": "A tidy inbox is a side effect of saying no.",
+      "pillar": "Productivity",
+      "category": "Email Habits",
+      "style": "Short Observations",
+      "tags": [
+        "email",
+        "focus"
+      ],
+      "verification_required": "yes"
+    },
+    {
+      "text": "   ",
+      "pillar": "Remote Work"
+    },
+    {
+      "pillar": "Remote Work",
+      "category": "Tools"
+    },
+    "not a record"
+  ]
+}

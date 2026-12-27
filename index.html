@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <link rel="icon" href="data:," />
+    <title>BuildrPost</title>
+    <meta name="description" content="Your private library of posts, ready to copy and publish." />
+    <meta name="theme-color" content="#eaf1f2" />
+    <style>
+      #splash { position: fixed; inset: 0; z-index: 100; background: #0a2329; color: #e9fbff; text-align: center; transition: opacity .3s; }
+      #splash.gone { opacity: 0; pointer-events: none; }
+      /* Same size and place as Android's own launch screen, so the two read as one. */
+      #splash img { position: absolute; left: 50%; top: 50%; margin: -75px 0 0 -75px; border-radius: 32px; }
+      #splash p { position: absolute; left: 0; right: 0; top: calc(50% + 104px); margin: 0; animation: splash-in .5s .15s both ease-out; }
+      #splash strong { display: block; font: 780 2.7rem/1.1 'Bricolage Grotesque Variable', system-ui, sans-serif; letter-spacing: -.02em; }
+      #splash b { font-weight: inherit; color: #3fd3ea; }
+      #splash span { display: block; margin-top: 6px; font: 560 1.15rem 'Figtree Variable', system-ui, sans-serif; color: #b9d3d8; }
+      @keyframes splash-in { from { opacity: 0; transform: translateY(10px); } }
+      @media (prefers-reduced-motion: reduce) { #splash p { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="splash">
+      <img src="/src/assets/badge.webp" alt="" width="150" height="150" />
+      <p><strong><b>Buildr</b>Post</strong><span>by ExpatBuildr</span></p>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

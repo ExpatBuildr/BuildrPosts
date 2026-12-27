@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BuildrPost</string>
+    <string name="title_activity_main">BuildrPost</string>
+    <string name="package_name">com.expatbuildr.buildrpost</string>
+    <string name="custom_url_scheme">com.expatbuildr.buildrpost</string>
+</resources>

@@ -1,0 +1,7 @@
+{
+  "appId": "com.expatbuildr.buildrpost",
+  "appName": "BuildrPost",
+  "webDir": "dist",
+  "backgroundColor": "#0a2329",
+  "plugins": { "SystemBars": { "insetsHandling": "native", "initialViewportFitValueHint": "cover" } }
+}

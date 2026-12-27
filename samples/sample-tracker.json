@@ -1,0 +1,509 @@
+{
+  "tracker": "BuildrPost samples",
+  "posts": [
+    {
+      "id": "sample-001",
+      "text": "Applying to 100 remote jobs with one resume is slower than applying to 10 with ten.\n\nRewrite the top third for each role. That is the only part most people read.",
+      "pillar": "Remote Work",
+      "category": "Job Search",
+      "style": "Practical Advice",
+      "tags": [
+        "remote jobs",
+        "applications"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-002",
+      "text": "The best remote teams don't have fewer meetings. They have better documents.",
+      "pillar": "Remote Work",
+      "category": "Async Work",
+      "style": "Short Observations",
+      "tags": [
+        "async",
+        "teams"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-003",
+      "text": "What was the hardest part of landing your first remote job?",
+      "pillar": "Remote Work",
+      "category": "Job Search",
+      "style": "Questions",
+      "tags": [
+        "remote jobs",
+        "community"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-004",
+      "text": "How to read a remote job post before you apply:\n\n1. Look for a time zone. \"Remote\" with fixed US hours is a night shift in Manila.\n2. Look for a contract type. Contractor means you cover your own taxes, insurance and time off.\n3. Look for how they communicate. If the post lists five chat tools and no writing, expect to live in meetings.\n4. Look for a salary range. If there isn't one, ask before the first interview, not after the third.\n\nFive minutes of reading saves five weeks of interviews.",
+      "pillar": "Remote Work",
+      "category": "Job Search",
+      "style": "Educational",
+      "tags": [
+        "remote jobs",
+        "interviews"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-005",
+      "text": "Your first online income should be boring.\n\nSell a skill. Get paid. Then experiment.",
+      "pillar": "Making Money Online",
+      "category": "First Income",
+      "style": "Hot Takes",
+      "tags": [
+        "income",
+        "freelancing"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-006",
+      "text": "$50 a day is $18,250 a year.\n\nYou don't need a viral product. You need one small thing that works daily.",
+      "pillar": "Making Money Online",
+      "category": "First Income",
+      "style": "Statistics",
+      "tags": [
+        "income",
+        "math"
+      ],
+      "origin": "original",
+      "source": "BuildrPost sample library",
+      "verification_required": true
+    },
+    {
+      "id": "sample-007",
+      "text": "A freelancer I'll call Sam spent three months building a portfolio site.\n\nNo clients.\n\nThen Sam sent one useful, unasked-for fix to a local business. They paid for it the same week.\n\nThe portfolio was never the problem. Nobody had seen the work.",
+      "pillar": "Making Money Online",
+      "category": "Freelancing",
+      "style": "Storytelling",
+      "tags": [
+        "freelancing",
+        "clients"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-008",
+      "text": "Stop charging by the hour once you're fast.\n\nHourly pricing punishes you for getting better.",
+      "pillar": "Making Money Online",
+      "category": "Freelancing",
+      "style": "Practical Advice",
+      "tags": [
+        "pricing",
+        "freelancing"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-009",
+      "text": "You don't need a co-founder.\n\nYou need a customer.",
+      "pillar": "Entrepreneurship",
+      "category": "Starting Out",
+      "style": "Contrarian Takes",
+      "tags": [
+        "startups",
+        "customers"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-010",
+      "text": "Describe your business in five words. Go.",
+      "pillar": "Entrepreneurship",
+      "category": "Starting Out",
+      "style": "Engagement Hooks",
+      "tags": [
+        "community",
+        "startups"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-011",
+      "text": "Most small businesses don't fail because of a bad idea.\n\nThey fail because the owner is doing seven jobs and only one of them brings in money.\n\nWrite down everything you did last week. Mark the tasks that led to a sale. That list is your real business. The rest is a candidate for deleting, automating or delegating.",
+      "pillar": "Entrepreneurship",
+      "category": "Focus",
+      "style": "Industry Insights",
+      "tags": [
+        "focus",
+        "small business"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-012",
+      "text": "Busy is a feeling. Revenue is a number.",
+      "pillar": "Entrepreneurship",
+      "category": "Focus",
+      "style": "Short Observations",
+      "tags": [
+        "focus",
+        "revenue"
+      ],
+      "origin": "original",
+      "source": "BuildrPost sample library",
+      "verification_required": false
+    },
+    {
+      "id": "sample-013",
+      "text": "Cut your monthly costs from $3,000 to $1,500 and your savings last twice as long.\n\nThat is the whole idea behind geo arbitrage.",
+      "pillar": "Geo Arbitrage",
+      "category": "Cost of Living",
+      "style": "Data Nuggets",
+      "tags": [
+        "cost of living",
+        "runway"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": true
+    },
+    {
+      "id": "sample-014",
+      "text": "Moving somewhere cheaper won't fix a spending problem.\n\nIt just gives you a longer view of it.",
+      "pillar": "Geo Arbitrage",
+      "category": "Cost of Living",
+      "style": "Controversial Opinions",
+      "tags": [
+        "cost of living",
+        "money habits"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-015",
+      "text": "Before you move abroad to save money, price these five things:\n\n- Health insurance that covers you there\n- Visa fees and renewals\n- Flights home, including one emergency trip\n- Taxes in both countries\n- A month of overlap while you set up\n\nRent is the number everyone compares. These are the numbers that surprise them.",
+      "pillar": "Geo Arbitrage",
+      "category": "Planning a Move",
+      "style": "Educational",
+      "tags": [
+        "moving abroad",
+        "budget"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": true
+    },
+    {
+      "id": "sample-016",
+      "text": "If your rent dropped by half tomorrow, what would you do with the difference?",
+      "pillar": "Geo Arbitrage",
+      "category": "Planning a Move",
+      "style": "Questions",
+      "tags": [
+        "cost of living",
+        "community"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-017",
+      "text": "The first thing the Philippines taught me: build slack into every plan.\n\nThe traffic has its own schedule.",
+      "pillar": "Philippines Living",
+      "category": "Daily Life",
+      "style": "Personal Experiences",
+      "tags": [
+        "philippines",
+        "daily life"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-018",
+      "text": "Expats in the Philippines: what did you stop buying after your first month?",
+      "pillar": "Philippines Living",
+      "category": "Daily Life",
+      "style": "Questions",
+      "tags": [
+        "philippines",
+        "expats"
+      ],
+      "origin": "original",
+      "source": "BuildrPost sample library",
+      "verification_required": false
+    },
+    {
+      "id": "sample-019",
+      "text": "Working online from the Philippines? Get two internet providers and a power station before you get a better desk.\n\nUptime is part of your reputation.",
+      "pillar": "Philippines Living",
+      "category": "Internet and Power",
+      "style": "Practical Advice",
+      "tags": [
+        "philippines",
+        "internet"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-020",
+      "text": "Visa rules change. Screenshots of old Facebook comments don't.\n\nCheck the official immigration site before you book anything.",
+      "pillar": "Philippines Living",
+      "category": "Visas",
+      "style": "Educational",
+      "tags": [
+        "philippines",
+        "visas"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": true
+    },
+    {
+      "id": "sample-021",
+      "text": "A simple PDF that solves one problem beats a course nobody finishes.",
+      "pillar": "Digital Business",
+      "category": "Products",
+      "style": "Hot Takes",
+      "tags": [
+        "digital products",
+        "courses"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-022",
+      "text": "Version one was a spreadsheet.\n\nVersion two was the same spreadsheet with instructions.\n\nVersion three had a price.\n\nNothing about the formulas changed. People were paying to not feel lost.",
+      "pillar": "Digital Business",
+      "category": "Products",
+      "style": "Storytelling",
+      "tags": [
+        "digital products",
+        "templates"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-023",
+      "text": "Followers are rented. An email list is owned.\n\nBuild the one you can export.",
+      "pillar": "Digital Business",
+      "category": "Email Lists",
+      "style": "Contrarian Takes",
+      "tags": [
+        "email",
+        "audience"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-024",
+      "text": "Shipped something small today. Told people about it.\n\nThe second part was harder.",
+      "pillar": "Building in Public",
+      "category": "Progress",
+      "style": "Personal Experiences",
+      "tags": [
+        "shipping",
+        "progress"
+      ],
+      "origin": "original",
+      "source": "BuildrPost sample library",
+      "verification_required": false
+    },
+    {
+      "id": "sample-025",
+      "text": "Drop what you're building below. I'll reply with one honest suggestion.",
+      "pillar": "Building in Public",
+      "category": "Progress",
+      "style": "Engagement Hooks",
+      "tags": [
+        "community",
+        "feedback"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-026",
+      "text": "Sharing the messy middle gets more replies than sharing the launch.",
+      "pillar": "Building in Public",
+      "category": "Lessons",
+      "style": "Short Observations",
+      "tags": [
+        "lessons",
+        "audience"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-027",
+      "text": "Before you hire, record yourself doing the task once.\n\nThat video is the job description, the training and the test.",
+      "pillar": "Hiring and Outsourcing",
+      "category": "First Hire",
+      "style": "Practical Advice",
+      "tags": [
+        "hiring",
+        "training"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-028",
+      "text": "If your virtual assistant keeps guessing, the problem is your instructions.",
+      "pillar": "Hiring and Outsourcing",
+      "category": "First Hire",
+      "style": "Controversial Opinions",
+      "tags": [
+        "virtual assistants",
+        "management"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-029",
+      "text": "Hiring abroad works when both sides win.\n\nPay on time. Pay above the local going rate. Write things down. You'll keep good people for years while everyone else reposts the same job every month.",
+      "pillar": "Hiring and Outsourcing",
+      "category": "Fair Pay",
+      "style": "Industry Insights",
+      "tags": [
+        "hiring",
+        "pay"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-030",
+      "text": "Three ways to make a post easier to read:\n\n1. Cut the first sentence. The second is usually the real start.\n2. Swap one abstract word for something you can picture.\n3. End when the point lands. Don't explain the ending.",
+      "pillar": "Sales and Marketing",
+      "category": "Copywriting",
+      "style": "Educational",
+      "tags": [
+        "copywriting",
+        "writing"
+      ],
+      "origin": "original",
+      "source": "BuildrPost sample library",
+      "verification_required": false
+    },
+    {
+      "id": "sample-031",
+      "text": "Your cold message isn't being ignored because it's cold.\n\nIt's being ignored because it's about you.",
+      "pillar": "Sales and Marketing",
+      "category": "Outreach",
+      "style": "Hot Takes",
+      "tags": [
+        "outreach",
+        "sales"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-032",
+      "text": "I write about remote work, living abroad and building income online.\n\nIf that's the life you're putting together, follow along.",
+      "pillar": "Sales and Marketing",
+      "category": "Offers",
+      "style": "Promotional",
+      "tags": [
+        "audience",
+        "offers"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-033",
+      "text": "Motivation gets you to post once. A library gets you to post daily.",
+      "pillar": "Mindset and Reality",
+      "category": "Consistency",
+      "style": "Short Observations",
+      "tags": [
+        "consistency",
+        "content"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-034",
+      "text": "Day 1: excited.\nDay 12: bored.\nDay 40: wondering if anyone reads this.\nDay 41: a message from someone who read all of it.\n\nMost people quit on day 40.",
+      "pillar": "Mindset and Reality",
+      "category": "Consistency",
+      "style": "Storytelling",
+      "tags": [
+        "consistency",
+        "patience"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-035",
+      "text": "Freedom isn't doing nothing on a beach.\n\nIt's choosing which problems you wake up to.",
+      "pillar": "Mindset and Reality",
+      "category": "Freedom",
+      "style": "Contrarian Takes",
+      "tags": [
+        "freedom",
+        "lifestyle"
+      ],
+      "origin": "generated",
+      "source": "",
+      "verification_required": false
+    },
+    {
+      "id": "sample-036",
+      "text": "What does a good ordinary Tuesday look like for you?",
+      "pillar": "Mindset and Reality",
+      "category": "Freedom",
+      "style": "Questions",
+      "tags": [
+        "lifestyle",
+        "community"
+      ],
+      "origin": "original",
+      "source": "BuildrPost sample library",
+      "verification_required": false
+    }
+  ]
+}
